@@ -1,0 +1,11 @@
+{
+    "firstname": "Saharsh",
+    "lastname": "vanteru",
+    "totalprice": 123,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2021-12-08",
+        "checkout": "2022-04-26"
+    },
+    "additionalneeds": "Breakfastnsnacks"
+}
